@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Manrope', sans-serif;
+}
+
+body {
+  background: #E5DBE0;
+}
+
+/* HEADER */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  background: white;
+  border-bottom: 2px solid #ED2B7D;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  align-items: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.nav-links .active {
+  color: #ED2B7D;
+}
+
+.btn {
+  background: #ED2B7D;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn.small {
+  margin-top: 10px;
+}
+
+/* ABOUT */
+.about {
+  padding: 60px;
+}
+
+.desc {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.text {
+  margin-bottom: 30px;
+}
+
+/* FOUNDER */
+.founder {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#founder-img img {
+  width: 250px;
+  border-radius: 12px;
+}
+
+/* TEAM */
+.team {
+  padding: 60px;
+}
+
+.team-container {
+  display: flex;
+  gap: 20px;
+}
+
+.team-card {
+  text-align: center;
+}
+
+.team-card img {
+  width: 200px;
+  border-radius: 12px;
+}
+
+/* SALON */
+.salon {
+  padding: 60px;
+}
+
+.salon-container {
+  display: flex;
+  gap: 20px;
+}
+
+.salon-container img {
+  width: 300px;
+  border-radius: 12px;
+}
+
+/* FOOTER */
+.footer {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.footer-container {
+  border: 2px solid #ED2B7D;
+  padding: 20px 40px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.footer-links {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+.social-icons i {
+  margin: 10px;
+}
